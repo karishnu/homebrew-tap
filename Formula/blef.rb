@@ -1,7 +1,8 @@
 class Blef < Formula
   desc "Checks a shell command before running it"
-  homepage "https://github.com/karishnu/homebrew-tap"
+  homepage "https://github.com/karishnu/blef"
   version "0.1.0"
+  license "MIT"
 
   on_arm do
     url "https://github.com/karishnu/homebrew-tap/releases/download/blef-0.1.0/blef-0.1.0-macos-arm64.tar.gz"
